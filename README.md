@@ -1,3 +1,9 @@
+I am Ahnaf Abid, a web developer focused on full-stack products. I enjoy building clean and responsive web applications.
+
+I'm open to work and new opportunities (remote).
+
+Besides programming, I have an interest in content creation.
+
 # 💫 About Me:
 🔭 I’m currently working on a SaaS product.<br>🌱 I’m exploring Prisma.<br>💡 I love learning new technologies and improving my skills every day.<br>🎯 I aim to build web applications that solve real-world problems.<br>👯 I’m open to collaborating on interesting projects.<br>📫 How to reach me: ahnaf@abidnirob.com<br>
 
